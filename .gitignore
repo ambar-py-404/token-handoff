@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+AI_HANDOFF.md
+AI_HANDOFF.md.lock
+.AI_HANDOFF.*.tmp
+*.zip
